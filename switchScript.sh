@@ -19,6 +19,7 @@ record_item() { DESCRIPTION_LINES+=("${1} (${2:-unknown})"); }
 mkdir -p ./SwitchSD/atmosphere/config
 mkdir -p ./SwitchSD/atmosphere/hosts
 mkdir -p ./SwitchSD/atmosphere/contents/420000000007E51Anx-ovlloader
+mkdir -p ./SwitchSD/atmosphere/contents/420000000007E51Bnx-ovlloader
 mkdir -p ./SwitchSD/atmosphere/contents/0000000000534C56ReverseNX-RT
 mkdir -p ./SwitchSD/atmosphere/contents/4200000000000010ldn_mitm
 mkdir -p ./SwitchSD/atmosphere/contents/0100000000000352emuiibo
@@ -318,8 +319,8 @@ curl -sL "$download_url" -o NXThemesInstaller.nro && {
 #     rm daybreak_x.zip
 # fi
 
-### Fetch nx-ovlloader
-latest_release_info=$(curl -sL https://api.github.com/repos/zdm65477730/nx-ovlloader/releases/latest)
+### Fetch nx-ovlloader https://github.com/ppkantorski/nx-ovlloader/releases
+latest_release_info=$(curl -sL https://api.github.com/repos/ppkantorski/nx-ovlloader/releases/latest)
 download_url=$(echo "$latest_release_info" | grep -oP '"browser_download_url": "\Khttps://[^"]*nx-ovlloader.zip' | sed 's/"//g')
 curl -sL "$download_url" -o nx-ovlloader.zip&& {
     echo -e "nx-ovlloader download\033[32m success\033[0m."

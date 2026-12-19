@@ -73,6 +73,7 @@
   - 运行脚本（switchScript.sh）
 
 ## 更新日志
+- 2026-12-19 更新 `nx-ovlloader`
 - 2026-11-24 去除 `NXModManager`
 - 2026-04-25 恢复主题功能 `theme-patches`、`NXThemesInstaller`；极限超频插件改为 `Horizon-OC`，删除 `StatusMonitor`、`sys-clk-oc`、`OC Toolkit`（已停止维护）
 - 2026-04-20 添加 `autoSAVE`、`Sphaira`启动器
